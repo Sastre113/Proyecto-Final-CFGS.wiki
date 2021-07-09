@@ -21,3 +21,5 @@
 ## 11.11 Vista Lateral Derecha Barrera
 ![11.11 Vista Lateral Derecha Barrera](https://user-images.githubusercontent.com/22893383/125133704-89082d80-e106-11eb-937c-f7ee96c97e65.png)
 
+## Esquema del circuito
+![Esquema del circuito](https://user-images.githubusercontent.com/22893383/125134451-aee20200-e107-11eb-991c-bbda3038ac69.png)
