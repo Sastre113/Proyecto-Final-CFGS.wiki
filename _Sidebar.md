@@ -7,6 +7,21 @@
 >[1.4.1 Fases](Memoria#1.4.1)   
 [1.4.2 Explicación de cada fase](Memoria#1.4.2)
 
+[2.1 Planos](Planos)  
+>
+>>[2.1.1 Alzado](#1.11)  
+[2.1.2 Lateral Izquierda](#2.11)  
+[2.1.3 Vista Posterior](#3.11)  
+[2.1.4 Planta ](#4.11)  
+[2.1.5 Planta Sección A-A](#5.11)  
+[2.1.6 Planta Sección B-B](#6.11)  
+[2.1.7 Alzado LCD](#7.11)  
+[2.1.8 Vista Lateral Izquierda Interior LCD](#8.11)  
+[2.1.9 Alzado Barrera](#9.11)  
+[2.1.10 Vista Posterior Barrera](#10.11)
+[2.1.11 Vista Lateral Derecha Barrera](#11.11)
+  
+[2.2 Esquema del circuito](#circuito) 
 [3.1 Descripción de la maqueta](#3.1)  
 [3.2 Componentes](#3.2)  
 > [3.2.1 Sensor ultrasonido HC-SR04](#3.2.1)  
