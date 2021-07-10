@@ -37,7 +37,17 @@
 
 [3.3 Como se conectaran los componentes](Pliego-de-condiciones#3.3)  
 >[3.3.1 Tabla de conexionado ](Pliego-de-condiciones#3.3.1)  
+[3.3.2 Conexión entre Arduino y componentes](Pliego-de-condiciones#3.3.2) 
+ 
+[3.4 De que se encargará la placa Arduino Mega 2560](Pliego-de-condiciones#3.4)  
+>[3.4.1 Descripción general sus funciones](Pliego-de-condiciones#3.4.1)  
 
-[3.3.2 Conexión entre Arduino y componentes](Pliego-de-condiciones#3.3.2)  
->[3.4 De que se encargará la placa Arduino Mega 2560](Pliego-de-condiciones#3.4)  
->>[3.4.1 Descripción general sus funciones](Pliego-de-condiciones#3.4.1)  
+[3.5 Interfaz para dispositivos sobremesa](Pliego-de-condiciones#3.5)     
+>[3.5.1 Descripción y objetivo de la interfaz](Pliego-de-condiciones#3.5.1)   
+[3.5.2 Interfaz y su funcionamiento](Pliego-de-condiciones#3.5.2)   
+>>[3.5.2.1 Conectividad](Pliego-de-condiciones#3.5.2.1)   
+[3.5.2.2 Plazas del Parking](Pliego-de-condiciones#3.5.2.2)   
+[3.5.2.3 Control del Parking](Pliego-de-condiciones#3.5.2.3)   
+[3.5.2.4 Datos de Parking](Pliego-de-condiciones#3.5.2.4)
+   
+>[3.5.3 Modo de comunicación entre Arduino y el PC](Pliego-de-condiciones#3.5.3)   
