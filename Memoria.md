@@ -1,12 +1,4 @@
-## Tabla de contenido <a name="arriba">
-[1.1 Origen del proyecto y motivaciones](#1.1)  
-[1.2 Justificación de la solución tomada](#1.2)  
-[1.3 Resumen de los componentes y comportamiento esperado](#1.3)  
-[1.4 Planificación y programación del proyecto](#1.4)  
->[1.4.1 Fases](#1.4.1)   
-[1.4.2 Explicación de cada fase](#1.4.2) 
-
-## 1.1 Origen del proyecto y motivaciones <a name="1.1">
+## 1.1 Origen del proyecto y motivaciones <a name="1.1"> <a name="arriba">
 
 La idea original del proyecto nació como una aplicación que fuera capaz de controlar zonas libres para estacionar el coche en una ciudad. La aplicación hubiera sido para móviles bajo el SO de Android y estaría conectada a cada zona de estacionamiento con la tecnología instalada, estas zonas tendrían sensores y enviarían los datos a la aplicación. 
 
