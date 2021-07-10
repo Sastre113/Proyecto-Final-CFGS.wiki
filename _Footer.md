@@ -1,1 +1,1 @@
-Miguel Á. Sastre Gálvez, 2016. <a name="3.1"/> 
+Miguel Á. Sastre Gálvez, 2016.
