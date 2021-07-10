@@ -1,5 +1,5 @@
 # Sistema de control de parking automatizado por software <a name="arriba">
-## Introducción
+## Introducción <a name="introduccion">
 
 El proyecto recogido por este documento nació del interés por el mundo de la programación por parte del autor del documento, Miguel Ángel Sastre Gálvez, que durante los 2 años cursados en el I.E.S Felipe Solís Villechenous (Cabra) ha ido conociendo de la mano de Leonardo Cano Ocaña, tutor de este proyecto.
 
