@@ -1,5 +1,7 @@
 ## Tabla de contenido <a name="arriba">  
-[0.0 Introducción](Home)  
+[0.0 Introducción](Home)
+
+[1.0 Memoria](Memoria)    
 [1.1 Origen del proyecto y motivaciones](Memoria#1.1)  
 [1.2 Justificación de la solución tomada](Memoria#1.2)  
 [1.3 Resumen de los componentes y comportamiento esperado](Memoria#1.3)  
@@ -7,8 +9,8 @@
 >[1.4.1 Fases](Memoria#1.4.1)   
 [1.4.2 Explicación de cada fase](Memoria#1.4.2)
 
-[2.1 Planos](Planos)  
->
+[2.0 Planos](Planos)  
+> [2.1 Maqueta](Planos)  
 >>[2.1.1 Alzado](Planos#1.11)  
 [2.1.2 Lateral Izquierda](Planos#2.11)  
 [2.1.3 Vista Posterior](Planos#3.11)  
@@ -20,8 +22,10 @@
 [2.1.9 Alzado Barrera](Planos#9.11)  
 [2.1.10 Vista Posterior Barrera](Planos#10.11)  
 [2.1.11 Vista Lateral Derecha Barrera](Planos#11.11)  
-  
-[2.2 Esquema del circuito](Planos#circuito)   
+ 
+>[2.2 Esquema del circuito](Planos#circuito)
+
+[3.0 Pliego de condiciones](Pliego-de-condiciones)   
 [3.1 Descripción de la maqueta](Pliego-de-condiciones#3.1)    
 [3.2 Componentes](Pliego-de-condiciones#3.2)  
 > [3.2.1 Sensor ultrasonido HC-SR04](Pliego-de-condiciones#3.2.1)  
@@ -51,3 +55,13 @@
 [3.5.2.4 Datos de Parking](Pliego-de-condiciones#3.5.2.4)
    
 >[3.5.3 Modo de comunicación entre Arduino y el PC](Pliego-de-condiciones#3.5.3)   
+
+[4.0 Presupuesto](Presupuesto)  
+[4.1 Material para la maqueta](Presupuesto#4.1)    
+[4.2 Placa Arduino, sensores y módulos](Presupuesto#4.2)  
+[4.3 Materiales complementarios para la maqueta](Presupuesto#4.3)  
+[4.4 Coste total de todas las partes](Presupuesto#4.4)  
+
+[5.0 Conclusiones](Conclusiones) 
+[5.1 Problemas e inconvenientes encontrados](Conclusiones#5.1) 
+[5.2 Alternativas, mejoras y otras cuestiones](Conclusiones#5.2) 
