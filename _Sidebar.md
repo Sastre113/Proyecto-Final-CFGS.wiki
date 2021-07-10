@@ -40,16 +40,16 @@
 [3.2.6.4 Batería Auxiliar y Ventilador](Pliego-de-condiciones#3.2.6.4)
   
 >[3.3 Como se conectaran los componentes](Pliego-de-condiciones#3.3)  
->>[3.3.1 Tabla de conexionado ](Pliego-de-condiciones#3.3.1)  
-[3.3.2 Conexión entre Arduino y componentes](Pliego-de-condiciones#3.3.2)
+>>[3.3.1 Tabla de conexionado ](Pliego-de-condiciones#3.3.1)    
+[3.3.2 Conexión entre Arduino y componentes](Pliego-de-condiciones#3.3.2)  
  
->[3.4 De que se encargará la placa Arduino Mega 2560](Pliego-de-condiciones#3.4)  
->>[3.4.1 Descripción general sus funciones](Pliego-de-condiciones#3.4.1)
-[3.4.2 Explicación del código que ejecutara Arduino](Pliego-de-condiciones#3.4.2)
->>>[3.4.2.1 Librerías y Variables globales](Pliego-de-condiciones#3.4.2.1)
-[3.4.2.2 Arranque de Arduino](Pliego-de-condiciones#3.4.2.2)
-[3.4.2.3 Loop](Pliego-de-condiciones#3.4.2.3)
-[3.4.2.4 Funciones](Pliego-de-condiciones#3.4.2.4)
+>[3.4 De que se encargará la placa Arduino Mega 2560](Pliego-de-condiciones#3.4)    
+>>[3.4.1 Descripción general sus funciones](Pliego-de-condiciones#3.4.1)  
+[3.4.2 Explicación del código que ejecutara Arduino](Pliego-de-condiciones#3.4.2)  
+>>>[3.4.2.1 Librerías y Variables globales](Pliego-de-condiciones#3.4.2.1)  
+[3.4.2.2 Arranque de Arduino](Pliego-de-condiciones#3.4.2.2)  
+[3.4.2.3 Loop](Pliego-de-condiciones#3.4.2.3)  
+[3.4.2.4 Funciones](Pliego-de-condiciones#3.4.2.4)  
 
 
 >[3.5 Interfaz para dispositivos sobremesa](Pliego-de-condiciones#3.5)     
