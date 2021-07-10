@@ -758,7 +758,7 @@ El codigo arduino contará con 14 funciones, que se listaran a continuacion:
 * void control_barrera()
 * void control_interfaz()
 
-A. **initempo() y chktempo()**
+A. **initempo() y chktempo()**  
 Las funciones `void initempo()` y `unsigned long chktempo()` van juntas, `initempo()` inicializara nuestros temporizadores pasado X tiempo, un tiempo determinado por nosotros. `Chktempo()` se encarga de comprobar la variable y ver si se cumple el límite de tiempo impuesto por nosotros.
 
 ```
@@ -782,7 +782,7 @@ unsigned long chktempo(unsigned long *crono)
 }
 ```
 
-B. **control_plazas(bool nuevo_plaza)**
+B. **control_plazas(bool nuevo_plaza)**  
 La función `void control_plazas(bool &nuevo_plaza)` será la encargada del control de las plazas. Dentro de ella nos podemos encontrar con la función bool `sensor_plaza(int i)` que será la encargada de gobernar los sensores de ultrasonido HC-SR04 y los sensores de IR TCRT 5000/5000L
 
 ```
