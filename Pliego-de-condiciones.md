@@ -205,20 +205,36 @@ Para la ventilación se usara un ventilador común de 80mm de tamaño, este ser�
 ### 3.3.2 Conexión entre Arduino y componentes
 **Placa-Servomotor**
 ![Placa-Servomotor](https://user-images.githubusercontent.com/22893383/125171983-5c601e80-e1b7-11eb-8087-e2fcc00a15e3.png)
+***  
+
 **Placa-LCD**
 ![Placa-LCD](https://user-images.githubusercontent.com/22893383/125171994-6aae3a80-e1b7-11eb-84e9-b905600f78b9.png)
+***  
+
 **Placa-Led de ocupación**
 ![Placa-Led de ocupación](https://user-images.githubusercontent.com/22893383/125172001-7437a280-e1b7-11eb-9a95-61236b67f78b.png)
+***  
+
 **Placa-Sensor humedad**
 ![Placa-Sensor humedad](https://user-images.githubusercontent.com/22893383/125172014-83b6eb80-e1b7-11eb-9a0e-96ee4f63214a.png)
+***  
+
 **Placa-Módulo RFID**
 ![Placa-Módulo RFID](https://user-images.githubusercontent.com/22893383/125172028-903b4400-e1b7-11eb-8df2-e44828fe57d7.png)
+***  
+
 **Placa-TCRT 5000/5000L**
 ![Placa-TCRT 5000/5000L](https://user-images.githubusercontent.com/22893383/125172037-a0532380-e1b7-11eb-8c94-f0c9d43e15da.png)
+***    
+
 **Placa-HC-SR04**
-![Placa-HC-SR04](https://user-images.githubusercontent.com/22893383/125172045-ac3ee580-e1b7-11eb-8b9a-b137f3989934.png)
+![Placa-HC-SR04](https://user-images.githubusercontent.com/22893383/125172045-ac3ee580-e1b7-11eb-8b9a-b137f3989934.png)  
+***  
+
 **Placa-Zumbadores**
 ![Placa-Zumbadores](https://user-images.githubusercontent.com/22893383/125172057-bb259800-e1b7-11eb-98c7-e6eaee76813f.png)
+***  
+
 **Placa-Ventilador + Relé**
 ![Placa-Ventilador + Relé](https://user-images.githubusercontent.com/22893383/125172083-d1cbef00-e1b7-11eb-8e10-c883f287a686.png)
 
