@@ -1,4 +1,4 @@
-## Tabla de contenido <a name="Tabla">
+## Tabla de contenido <a name="arriba">
 [3.1 Descripción de la maqueta](#3.1)  
 [3.2 Componentes](#3.2)  
 > [3.2.1 Sensor ultrasonido HC-SR04](#3.2.1)  
