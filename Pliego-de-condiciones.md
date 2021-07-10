@@ -1,5 +1,9 @@
+## Tabla de contenido
+[3.1 Descripción de la maqueta](##3.1)
+[3.2 Componentes](##3.2)
 
-## 3.1 Descripción de la maqueta
+***
+## 3.1 Descripción de la maqueta <a name="3.1"/> 
 La maqueta consiste en la simulación de un parking real a escala, necesitando simular solo una pequeña cantidad de plazas, en este caso 3 plazas. El parking posee una entrada con una barrera, que controlara el acceso y además, contará con una pantalla LCD 16x2 que arrojara datos al usuario que desee entrar, entre los datos que se muestran en ella se encuentra:
 
 * Temperatura y humedad del parking
@@ -44,7 +48,7 @@ En el entretecho encontraremos toda la circuitería del parking, donde se ubicar
 * Potenciómetro
 * Resistencias
 * Batería
-
+<a name="3.2"/> 
 ## 3.2 Componentes
 
 ### 3.2.1 Sensor ultrasonido HC-SR04
