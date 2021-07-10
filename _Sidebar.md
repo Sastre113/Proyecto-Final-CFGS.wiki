@@ -1,11 +1,11 @@
 ## Tabla de contenido <a name="arriba">  
 [0.0 Introducción](Home)  
 [1.1 Origen del proyecto y motivaciones](Memoria#1.1)  
-[1.2 Justificación de la solución tomada](#1.2)  
-[1.3 Resumen de los componentes y comportamiento esperado](#1.3)  
-[1.4 Planificación y programación del proyecto](#1.4)  
->[1.4.1 Fases](#1.4.1)   
-[1.4.2 Explicación de cada fase](#1.4.2)
+[1.2 Justificación de la solución tomada](Memoria#1.2)  
+[1.3 Resumen de los componentes y comportamiento esperado](Memoria#1.3)  
+[1.4 Planificación y programación del proyecto](Memoria#1.4)  
+>[1.4.1 Fases](Memoria#1.4.1)   
+[1.4.2 Explicación de cada fase](Memoria#1.4.2)
 
 [3.1 Descripción de la maqueta](#3.1)  
 [3.2 Componentes](#3.2)  
