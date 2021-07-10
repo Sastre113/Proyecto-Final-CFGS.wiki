@@ -250,8 +250,8 @@ Sus funciones serán las siguientes:
 * **Control de pantalla LCD**. Esta pantalla indicara a los usuarios el estado del parking, sabiendo así, antes de entrar en él, si hay plazas ocupadas. También se mostrara información de la temperatura y la humedad y si se ha concedido o no, el acceso al parking.
 * **Control de ventilación e iluminación**, que mediante un relé se conmutara dada ciertas circunstancias 
 
-### 3.4.2 Explicación del código que ejecutara Arduino <a name="3.4.2"/>
-#### 3.4.2.1 Librerías y Variables globales <a name="3.4.2.1"/>
+### 3.4.2 Explicación del código que ejecutara Arduino <a name="3.4.2"/>  
+#### 3.4.2.1 Librerías y Variables globales <a name="3.4.2.1"/>  
 ```
 /**********************************/
 /*    Librerias                   */
