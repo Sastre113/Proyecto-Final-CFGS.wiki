@@ -1,4 +1,4 @@
-## 2.1 Planos
+## 2.1 Planos <a name="arriba"/> 
 ### 1.11 Alzado <a name="1.11"/> 
 ![1.11 Alzado](https://user-images.githubusercontent.com/22893383/125133031-81945480-e105-11eb-9cd1-2249b24dc4a9.png)
 ### 2.11 Lateral Izquierda <a name="2.11"/> 
