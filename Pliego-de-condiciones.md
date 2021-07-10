@@ -237,5 +237,19 @@ Para la ventilación se usara un ventilador común de 80mm de tamaño, este ser�
 
 **Placa-Ventilador + Relé**
 ![Placa-Ventilador + Relé](https://user-images.githubusercontent.com/22893383/125172083-d1cbef00-e1b7-11eb-8e10-c883f287a686.png)
+***
+
+## 3.4 De que se encargará la placa Arduino Mega 2560
+### 3.4.1 Descripción general sus funciones
+La placa Arduino Mega 2560 que será instalada en la maqueta, será el cerebro del parking. Será la encargada de manejar, controlar y dar energía a los diferentes componentes del sistema.
+
+Sus funciones serán las siguientes:
+* **Control de plazas**, mediante los sensores de ultrasonido (HC-SR04) e IR (TCRT 5000/5000L). Al usar 2 sensores por plazas, se disminuye la probabilidad de una mala lectura.
+* **Control de temperatura y humedad** del parking con el sensor DHT-11. Gracias al sensor DHT-11 el código que ejecutara Arduino se podrá usar para identificar posibles incendios en caso de que la temperatura se eleve por encima de la temperatura máxima estándar de la época.
+* **Control del acceso al parking**, mediante un servomotor, que hará de barrera y un módulo RFID que controlara esta barrera. Gracias al modo RFID, se puede tener una base de datos de usuarios que tenga permitido el acceso al parking, conociendo así, quienes han accedido al parking y durante cuanto han estado en él.
+* **Control de pantalla LCD**. Esta pantalla indicara a los usuarios el estado del parking, sabiendo así, antes de entrar en él, si hay plazas ocupadas. También se mostrara información de la temperatura y la humedad y si se ha concedido o no, el acceso al parking.
+* **Control de ventilación e iluminación**, que mediante un relé se conmutara dada ciertas circunstancias 
+
+
 
 
