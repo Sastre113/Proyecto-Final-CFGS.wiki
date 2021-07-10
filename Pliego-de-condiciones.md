@@ -1,6 +1,8 @@
 ## Tabla de contenido
 [3.1 Descripción de la maqueta](#3.1)
-[3.2 Componentes](3.2)
+[3.2 Componentes](#3.2)
+[](#)
+[](#)
 
 ***
 ## 3.1 Descripción de la maqueta <a name="3.1"/> 
@@ -51,7 +53,7 @@ En el entretecho encontraremos toda la circuitería del parking, donde se ubicar
 
 ## 3.2 Componentes <a name="3.2"/> 
 
-### 3.2.1 Sensor ultrasonido HC-SR04
+### 3.2.1 Sensor ultrasonido HC-SR04 <a name="3.2.1"/> 
 El módulo HC – SR04 se trata de un transmisor y receptor de ondas ultrasónicas, con un rango de entre 2 cm y 400 cm. 
 
 El funcionamiento básico consiste en: 
@@ -80,7 +82,7 @@ Al recibir un pulso de 10uS mediante la tecnología TTL, el modulo iniciara una 
 #### Ubicación en la maqueta 
 Habrá 3 módulos HC-SR04 en la maqueta que cada uno de ellos ira encima de cada plaza del parking. Estos detectara si hay un cambio en la distancia que normalmente detecta y con ello, se podrá saber si hay algo debajo de ellos. 
 
-### 3.2.2 Sensor de Infrarrojos TCRT 5000/5000L
+### 3.2.2 Sensor de Infrarrojos TCRT 5000/5000L <a name="3.2.2"/> 
 El sensor TCRT5000 y 5000L, se trata de un módulo compuesto por un emisor de infrarrojos y un fototransistor. 
 
 El funcionamiento básico consiste en: 
@@ -98,7 +100,7 @@ El funcionamiento básico consiste en:
 **Diagrama y esquema de TCRT 5000/5000L**
 ![Diagrama y esquema de TCRT 5000/5000L](https://user-images.githubusercontent.com/22893383/125136226-b48d1700-e10a-11eb-92d2-f7763be61f6c.png)  
 
-### 3.2.3 Placa Arduino Mega 2560
+### 3.2.3 Placa Arduino Mega 2560 <a name="3.2.3"/> 
 Arduino Mega 2560 es una placa microcontroladora basada en ATmega2560.  
 
 Características: 
@@ -124,7 +126,7 @@ Características:
 Arduino cuenta con su propia IDE para desarrollar sus programas y cargarlos a una placa Arduino. La sintaxis del lenguaje de programación Arduino es una versión simplificada de C/C++. Para este proyecto se usara esta IDE aunque es posible programar una placa Arduino con otras IDE’s.  
 ![IDE Arduino](https://user-images.githubusercontent.com/22893383/125136564-5e6ca380-e10b-11eb-8e4b-bd17fb2cc69e.png)
 
-### 3.2.4 Modulo RFID MFRC 522
+### 3.2.4 Modulo RFID MFRC 522 <a name="3.2.4"/> 
 El módulo, modelo MFRC522, es una placa integrada con un lector y escritor IC de comunicación sin contacto de una frecuencia de 13,56 MHz. El módulo RC 522 usa un sistema avanzado de modulación y demodulación para todo tipo de dispositivos pasivos.
 
 El funcionamiento básico consiste en:
@@ -143,15 +145,15 @@ Los TAGs viene en diferentes modelos, los más comunes son en tarjetas y en llav
 
 Los Tags tienen internamente una antena y un microchip, encargado de realizar todo el proceso de comunicación, la energía lo obtiene de la señal de radiofrecuencia, que si bien la energía en la señal es pequeña, es suficiente para hacer trabajar el microchip, esto es la razón por la que es necesario acercarlos a una pequeña distancia generalmente menor a 10 cm. Pero existen Tags activos, que incorporan baterías, estos tiene alcance de varios metros de distancia.
 
-### 3.2.5 Modulo Relé
+### 3.2.5 Modulo Relé <a name="3.2.5"/> 
 El relé es un dispositivo electromagnético. Funciona como un interruptor controlado por un circuito eléctrico en el que, por medio de una bobina y un electroimán, se acciona un juego de uno o varios contactos que permiten abrir o cerrar otros circuitos eléctricos independientes. Es la definición básica de un relé común.  
 
 ![Relé](https://user-images.githubusercontent.com/22893383/125136829-d76bfb00-e10b-11eb-95df-de7fdb043092.png)  
 El modulo relé que usaremos tendrá 4 relé controlados por Arduino, mediante valores de tensión Altos y Bajos. Cada relé puede tener posiciones tanto NA como NC. Al recibir un valor de tensión, el relé se abrirá o cerrara.
 
-### 3.2.6 Otros componentes
+### 3.2.6 Otros componentes <a name="3.2.6"/>
 
-#### 3.2.6.1 Resistencias
+#### 3.2.6.1 Resistencias <a name="3.2.6.1"/>
 La definición más extendida sobre las resistencias es que una resistencia es un elemento pasivo que disipa energía en forma de calor según la ley de Joule. 
 
 Para este proyecto, se necesitara una determinada cantidad de resistencias fijas de un valor determinado, para que ciertos componentes como los sensores de IR o los led’s funcionen correctamente y evitando que se deterioren.
@@ -167,7 +169,7 @@ Además se necesita de un potenciómetro, que consiste en una resistencia que pu
 ![Resistencias](https://user-images.githubusercontent.com/22893383/125136997-1e59f080-e10c-11eb-8795-38d357087bf7.png)
 ![Potenciometro](https://user-images.githubusercontent.com/22893383/125137033-2ca80c80-e10c-11eb-8c78-2003dbeadc25.png)
 
-#### 3.2.6.2 LED's
+#### 3.2.6.2 LED's <a name="3.2.6.2"/>
 Un led es un componente opto electrónico pasivo y, más concretamente, un diodo qué emite luz.
 
 En este proyecto, los led’s serán usados con varios fines:
@@ -183,7 +185,7 @@ Para llevar a cabo cada misión, se ha decidido usar 2 tipos de led’s distinto
 ![led's 3mm](https://user-images.githubusercontent.com/22893383/125137096-48131780-e10c-11eb-9511-b3bd8e8d20d9.png)
 ![led blanco 5mm](https://user-images.githubusercontent.com/22893383/125137122-57926080-e10c-11eb-844d-0d034e793482.png)
 
-#### 3.2.6.3 Servomotor
+#### 3.2.6.3 Servomotor <a name="3.2.6.3"/>
 Un servomotor (también llamado servo) es un dispositivo similar a un motor de corriente continua que tiene la capacidad de ubicarse en cualquier posición dentro de su rango de operación, y mantenerse estable en dicha posición.
 
 El servomotor en este proyecto jugará el papel de hacer de barrera. El servomotor usado en la maqueta consta de 3 cables, siendo Positivo (Rojo), Negativo (Negro) y Control (Amarillo).
@@ -191,22 +193,22 @@ El servomotor en este proyecto jugará el papel de hacer de barrera. El servomot
 El control de un servomotor se realiza mediante PWM.
 ![Servomotor](https://user-images.githubusercontent.com/22893383/125137164-6ed14e00-e10c-11eb-82b6-240b29c9d406.png)
 
-#### 3.2.6.4 Batería Auxiliar y Ventilador
+#### 3.2.6.4 Batería Auxiliar y Ventilador <a name="3.2.6.4"/>
 Para la ventilación se usara un ventilador común de 80mm de tamaño, este será alimentado con una batería de 7,8v independiente al sistema de alimentación del resto del circuito.
 
 ![Ventilador](https://user-images.githubusercontent.com/22893383/125137203-84467800-e10c-11eb-9888-ad5580ca210d.png)
 ![Batería](https://user-images.githubusercontent.com/22893383/125137248-9aeccf00-e10c-11eb-809d-31afc1d8e134.png)
 
 
-## 3.3 Como se conectaran los componentes
-### 3.3.1 Tabla de conexionado
+## 3.3 Como se conectaran los componentes <a name="3.3"/>
+### 3.3.1 Tabla de conexionado <a name="3.3.1"/>
 ![image](https://user-images.githubusercontent.com/22893383/125171868-e52a8a80-e1b6-11eb-9acf-6852eb7d781c.png)  
 ![image](https://user-images.githubusercontent.com/22893383/125171875-ee1b5c00-e1b6-11eb-86ec-a151cc19dbb1.png)  
 ![image](https://user-images.githubusercontent.com/22893383/125171885-f5db0080-e1b6-11eb-9424-5b57abf35537.png)  
 ![image](https://user-images.githubusercontent.com/22893383/125171890-fbd0e180-e1b6-11eb-9644-8b4a46f34284.png)  
 ![image](https://user-images.githubusercontent.com/22893383/125171898-03908600-e1b7-11eb-94fb-234503ecd253.png)  
 
-### 3.3.2 Conexión entre Arduino y componentes
+### 3.3.2 Conexión entre Arduino y componentes <a name="3.3.2"/>
 **Placa-Servomotor**
 ![Placa-Servomotor](https://user-images.githubusercontent.com/22893383/125171983-5c601e80-e1b7-11eb-8087-e2fcc00a15e3.png)
 ***  
@@ -243,8 +245,8 @@ Para la ventilación se usara un ventilador común de 80mm de tamaño, este ser�
 ![Placa-Ventilador + Relé](https://user-images.githubusercontent.com/22893383/125172083-d1cbef00-e1b7-11eb-8e10-c883f287a686.png)
 ***
 
-## 3.4 De que se encargará la placa Arduino Mega 2560
-### 3.4.1 Descripción general sus funciones
+## 3.4 De que se encargará la placa Arduino Mega 2560 <a name="3.4"/>
+### 3.4.1 Descripción general sus funciones <a name="3.4.1"/>
 La placa Arduino Mega 2560 que será instalada en la maqueta, será el cerebro del parking. Será la encargada de manejar, controlar y dar energía a los diferentes componentes del sistema.
 
 Sus funciones serán las siguientes:
