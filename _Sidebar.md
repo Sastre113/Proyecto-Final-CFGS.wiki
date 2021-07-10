@@ -62,6 +62,6 @@
 [4.3 Materiales complementarios para la maqueta](Presupuesto#4.3)  
 [4.4 Coste total de todas las partes](Presupuesto#4.4)  
 
-[5.0 Conclusiones](Conclusiones) 
-[5.1 Problemas e inconvenientes encontrados](Conclusiones#5.1) 
-[5.2 Alternativas, mejoras y otras cuestiones](Conclusiones#5.2) 
+[5.0 Conclusiones](Conclusiones)   
+[5.1 Problemas e inconvenientes encontrados](Conclusiones#5.1)   
+[5.2 Alternativas, mejoras y otras cuestiones](Conclusiones#5.2)   
