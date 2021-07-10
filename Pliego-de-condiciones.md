@@ -48,8 +48,8 @@ En el entretecho encontraremos toda la circuitería del parking, donde se ubicar
 * Potenciómetro
 * Resistencias
 * Batería
-<a name="3.2"/> 
-## 3.2 Componentes
+
+## 3.2 Componentes <a name="3.2"/> 
 
 ### 3.2.1 Sensor ultrasonido HC-SR04
 El módulo HC – SR04 se trata de un transmisor y receptor de ondas ultrasónicas, con un rango de entre 2 cm y 400 cm. 
