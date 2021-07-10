@@ -417,7 +417,7 @@ LiquidCrystal lcd(42, 43, 44, 45, 46, 47);
 Servo SERVO;
 
 ```
-#### 3.4.2.2 Arranque de Arduino <a name="3.4.2.2"/>
+#### 3.4.2.2 Arranque de Arduino <a name="3.4.2.2"/>  
 La función `Setup()`, es la primera arrancar, usada para inicializar variables, el modo de los pin, arrancar las librerías y algunas funciones más. Esta parte del código solo se ejecutara 1 vez.
 
 Lo primero que se hará en el Setup, será iniciar la comunicación serie con la función `Serial.begin()` , con un valor de 9600 baudio.
@@ -702,7 +702,7 @@ void setup()
 }
 ```
 
-#### 3.4.2.3 Loop <a name="3.4.2.3"/>
+#### 3.4.2.3 Loop <a name="3.4.2.3"/>  
 Después de ejecutarse la función `Setup()`, se ejecutara la función `loop()`, que a diferencia de la función `Setup()`, se ejecutara una y otra vez, de manera infinita, por tanto, aquí es donde ira todo nuestro programa.
 
 Podemos encontrar las siguientes funciones en el loop:
@@ -898,7 +898,7 @@ bool sensor_plaza(int i)
 }
 ```
 
-C. **control_temperatura()**
+C. **control_temperatura()**  
 La función void control_temperatura() será la encargada del control y gestion de los datos obtenidos por los sensores DHT-11, obteniendo asi la temperatura y humedad del parking.
 
 ```
@@ -947,7 +947,7 @@ void control_temperatura()
 }
 ```
 
-D. **alarma()**
+D. **alarma()**    
 La función `void alarma()` se encargará del control de la alarma del parking.
 ```
 void alarma()
@@ -988,7 +988,7 @@ void alarma()
 }
 ```
 
-F. **control_lcd()**
+E. **control_lcd()**  
 La función `void control_lcd()` será la encargada del control de la información mostrada a través de la pantalla LCD.
 
 ```
@@ -1045,7 +1045,7 @@ void control_lcd()
  }
 }
 ```
-G. **control_iluminacion(),control_ventilacion(),control_aux()**
+F. **control_iluminacion(),control_ventilacion(),control_aux()**  
 Las funciones `void control_iluminacion()`, `void control_ventilacion()`,`void control_aux()` serán las encargadas de gobernar el módulo relé que estará instalado en el parking, que a su vez gobierna los diferentes sistemas del parking. 
 
 ```
@@ -1093,7 +1093,7 @@ void control_aux()
 }
 ```
 
-H. **control_acceso()** 
+G. **control_acceso()**   
 La función `void control_acceso()` será la encargada de gobernar el módulo RFID, por lo tanto, nos aportara los datos de que usuario entra o sale del parking, esto se hace mediante la función `boolean compareArray(byte array1[], byte array2[])`, que compara los datos ID del TAG leído con los datos de ID conocidos. Por último, la función void `control_acceso()` controlara la barrera con sus variables en la función La función `void control_barrera()`
 
 ```
@@ -1193,7 +1193,7 @@ void control_acceso()
 }
 ```
 
-I. **control_interfaz()** 
+H. **control_interfaz()**   
 La función `void control_interfaz()` será la encargada de la gestión de los datos, enviando los datos a la interfaz para que el usuario final tenga toda la información de lo que está ocurriendo en el parking. Para el funcionamiento de la comunicación serie entre Arduino y la Interfaz se ha creado un lenguaje de comunicación para el entendimiento de ambos lenguajes. El código usado es el siguiente:
 
 * ‘0’ y ‘1’  Iluminación
