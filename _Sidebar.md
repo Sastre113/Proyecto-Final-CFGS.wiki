@@ -1,5 +1,5 @@
 ## Tabla de contenido <a name="arriba">  
-[[Home]](#introduccion)  
+[[Home]]  
 [1.1 Origen del proyecto y motivaciones](#1.1)  
 [1.2 Justificación de la solución tomada](#1.2)  
 [1.3 Resumen de los componentes y comportamiento esperado](#1.3)  
