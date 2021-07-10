@@ -1,4 +1,12 @@
-## 1.1 Origen del proyecto y motivaciones <a name="arriba">
+## Tabla de contenido <a name="arriba">
+[1.1 Origen del proyecto y motivaciones](#1.1)  
+[1.2 Justificación de la solución tomada](#1.2)  
+[1.3 Resumen de los componentes y comportamiento esperado](#1.3)  
+[1.4 Planificación y programación del proyecto](#1.4)  
+>[1.4.1 Fases](#1.4.1)   
+[1.4.2 Explicación de cada fase](#1.4.2) 
+
+## 1.1 Origen del proyecto y motivaciones <a name="1.1">
 
 La idea original del proyecto nació como una aplicación que fuera capaz de controlar zonas libres para estacionar el coche en una ciudad. La aplicación hubiera sido para móviles bajo el SO de Android y estaría conectada a cada zona de estacionamiento con la tecnología instalada, estas zonas tendrían sensores y enviarían los datos a la aplicación. 
 
@@ -10,7 +18,7 @@ Pero esta idea, era complicada de llevar debido a varios factores.
 
 Los 2 últimos puntos eran unos grandes inconvenientes a tener en cuenta, ya que si no se pueden obtener datos fiables, el proyecto se hubiera visto arruinado antes de siquiera iniciarse, lo que me llevo a la solución tomada que se recoge en este documento. A nivel social, se debería comprobar que este sistema no provocara incidentes entre los conductores.
 
-## 1.2 Justificación de la solución tomada
+## 1.2 Justificación de la solución tomada <a name="1.2">
 
 Desarrollar el proyecto en un parking surgió de la necesidad de redimensionarlo, llevándolo a un entorno cerrado y controlado, donde se podría obtener mejores datos sobre la experiencia de los usuarios. Por ello, el otro proyecto quedo a un lado, aunque gracias a él, nació la idea para este.
 
@@ -21,7 +29,7 @@ El proyecto entonces recogido en este documento, ha recibido el nombre de "Siste
 La solución tomada para la realización de este proyecto ha sido influenciada para probar si era posible controlar un parking de manera económica y sin usar sensores y dispositivos de alto valor monetario, así, reduciendo el coste de construcción del sistema, mantenimiento y supervisión de él. Lo que nos lleva a seleccionar unos componentes de bajo valor económico pero con unas prestaciones a la altura para lo que necesitamos.
 
 
-## 1.3 Resumen de los componentes y comportamiento esperado
+## 1.3 Resumen de los componentes y comportamiento esperado <a name="1.3">
 
 En las siguientes líneas se listara brevemente los componentes que conforma el proyecto y como se espera que actúen.
 
@@ -38,8 +46,8 @@ En las siguientes líneas se listara brevemente los componentes que conforma el 
 
 En el pliego de condiciones se tratará de explicar individualmente cada componente, desde su comportamiento teórico suministrado por el fabricante hasta el práctico recogido de las pruebas.
 
-## 1.4 Planificación y programación del proyecto
-### 1.4.1 Fases
+## 1.4 Planificación y programación del proyecto <a name="1.4">
+### 1.4.1 Fases <a name="1.4.1">
 El proyecto estará dividido en 5 grandes fases:
 
 1. Elaboración de este documento.
@@ -52,7 +60,7 @@ La fecha de iniciación se efectuara 14 de Marzo y teniendo como fecha de finali
 ![Sin título](https://user-images.githubusercontent.com/22893383/125127120-5fe29f80-e0fc-11eb-880f-1c97aa714112.png)
 Entre esas fechas, se hará realidad el proyecto recogido por este documento. Dando 13 semanas en total para terminar el proyecto.
 
-### 1.4.2 Explicación de cada fase
+### 1.4.2 Explicación de cada fase <a name="1.4.2">
 #### 1. Elaboración de este documento
 La primera fase es aquella en la que el proyectista realiza el documento del proyecto, donde se explica en que consiste el proyecto, quien lo recibirá, la finalidad del proyecto, las fases por cuales pasara, la explicación de los componentes, los que se espera de ellos y como deben de ser, como deben de ser montados, etc. En resumen, se trata del documento que recoge como se inició el proyecto y como debe acabar.
 El proyectista ocupara entre 1 y 2 semanas para la elaboración completa del documento, aunque este no estará finalizado por completo, hasta las comprobaciones y pruebas pertinentes.
