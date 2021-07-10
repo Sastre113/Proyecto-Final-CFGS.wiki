@@ -703,7 +703,7 @@ void setup()
 ```
 
 #### 3.4.2.3 Loop <a name="3.4.2.3"/>
-Después de ejecutarse la función Setup(), se ejecutara la función loop(), que a diferencia de la función Setup(), se ejecutara una y otra vez, de manera infinita, por tanto, aquí es donde ira todo nuestro programa.
+Después de ejecutarse la función `Setup()`, se ejecutara la función `loop()`, que a diferencia de la función `Setup()`, se ejecutara una y otra vez, de manera infinita, por tanto, aquí es donde ira todo nuestro programa.
 
 Podemos encontrar las siguientes funciones en el loop:
 * `Control_plazas()`, el código que controlara los sensores de las plazas, tanto el de ultrasonido como el IR.
@@ -759,7 +759,7 @@ El codigo arduino contará con 14 funciones, que se listaran a continuacion:
 * void control_interfaz()
 
 A. **initempo() y chktempo()**
-Las funciones void initempo() y unsigned long chktempo() van juntas, initempo() inicializara nuestros temporizadores pasado X tiempo, un tiempo determinado por nosotros. Chktempo() se encarga de comprobar la variable y ver si se cumple el límite de tiempo impuesto por nosotros.
+Las funciones `void initempo()` y `unsigned long chktempo()` van juntas, `initempo()` inicializara nuestros temporizadores pasado X tiempo, un tiempo determinado por nosotros. `Chktempo()` se encarga de comprobar la variable y ver si se cumple el límite de tiempo impuesto por nosotros.
 
 ```
 /*****************Funcion Temporizador*****************/
@@ -783,7 +783,7 @@ unsigned long chktempo(unsigned long *crono)
 ```
 
 B. **control_plazas(bool nuevo_plaza)**
-La función void control_plazas(bool &nuevo_plaza) será la encargada del control de las plazas. Dentro de ella nos podemos encontrar con la función bool sensor_plaza(int i) que será la encargada de gobernar los sensores de ultrasonido HC-SR04 y los sensores de IR TCRT 5000/5000L
+La función `void control_plazas(bool &nuevo_plaza)` será la encargada del control de las plazas. Dentro de ella nos podemos encontrar con la función bool `sensor_plaza(int i)` que será la encargada de gobernar los sensores de ultrasonido HC-SR04 y los sensores de IR TCRT 5000/5000L
 
 ```
 /*****************Funcion Plazas*****************/
@@ -948,7 +948,7 @@ void control_temperatura()
 ```
 
 D. **alarma()**
-La función void alarma() se encargará del control de la alarma del parking.
+La función `void alarma()` se encargará del control de la alarma del parking.
 ```
 void alarma()
 {
@@ -989,7 +989,7 @@ void alarma()
 ```
 
 F. **control_lcd()**
-La función void control_lcd() será la encargada del control de la información mostrada a través de la pantalla LCD.
+La función `void control_lcd()` será la encargada del control de la información mostrada a través de la pantalla LCD.
 
 ```
 /*****************Funcion LCD*****************/
@@ -1045,8 +1045,8 @@ void control_lcd()
  }
 }
 ```
-G. **control_iluminacion(),control_ventilacion(),control_aux() **
-Las funciones void control_iluminacion(), void control_ventilacion(),void control_aux() serán las encargadas de gobernar el módulo relé que estará instalado en el parking, que a su vez gobierna los diferentes sistemas del parking. 
+G. **control_iluminacion(),control_ventilacion(),control_aux()**
+Las funciones `void control_iluminacion()`, `void control_ventilacion()`,`void control_aux()` serán las encargadas de gobernar el módulo relé que estará instalado en el parking, que a su vez gobierna los diferentes sistemas del parking. 
 
 ```
 /*****************Funcion Iluminacion*****************/
@@ -1094,7 +1094,7 @@ void control_aux()
 ```
 
 H. **control_acceso()** 
-La función void control_acceso() será la encargada de gobernar el módulo RFID, por lo tanto, nos aportara los datos de que usuario entra o sale del parking, esto se hace mediante la función boolean compareArray(byte array1[], byte array2[]), que compara los datos ID del TAG leído con los datos de ID conocidos. Por último, la función void control_acceso() controlara la barrera con sus variables en la función La función void control_barrera()
+La función `void control_acceso()` será la encargada de gobernar el módulo RFID, por lo tanto, nos aportara los datos de que usuario entra o sale del parking, esto se hace mediante la función `boolean compareArray(byte array1[], byte array2[])`, que compara los datos ID del TAG leído con los datos de ID conocidos. Por último, la función void `control_acceso()` controlara la barrera con sus variables en la función La función `void control_barrera()`
 
 ```
 /*****************Funcion Acceso al parking*****************/
@@ -1194,7 +1194,7 @@ void control_acceso()
 ```
 
 I. **control_interfaz()** 
-La función void control_interfaz() será la encargada de la gestión de los datos, enviando los datos a la interfaz para que el usuario final tenga toda la información de lo que está ocurriendo en el parking. Para el funcionamiento de la comunicación serie entre Arduino y la Interfaz se ha creado un lenguaje de comunicación para el entendimiento de ambos lenguajes. El código usado es el siguiente:
+La función `void control_interfaz()` será la encargada de la gestión de los datos, enviando los datos a la interfaz para que el usuario final tenga toda la información de lo que está ocurriendo en el parking. Para el funcionamiento de la comunicación serie entre Arduino y la Interfaz se ha creado un lenguaje de comunicación para el entendimiento de ambos lenguajes. El código usado es el siguiente:
 
 * ‘0’ y ‘1’  Iluminación
 * ‘2’ y ‘3’  Ventilación 
