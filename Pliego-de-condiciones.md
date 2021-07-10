@@ -1,6 +1,6 @@
 ## Tabla de contenido
-[3.1 Descripción de la maqueta](##3.1)
-[3.2 Componentes](##3.2)
+[3.1 Descripción de la maqueta](#3.1)
+[3.2 Componentes](#3.2)
 
 ***
 ## 3.1 Descripción de la maqueta <a name="3.1"/> 
