@@ -88,7 +88,7 @@ El funcionamiento básico consiste en:
 ![TCRT 5000/5000L](https://user-images.githubusercontent.com/22893383/125136097-6d068b00-e10a-11eb-99e7-6bc5a67c20e2.png)  
 
 #### Parámetros eléctricos
-**Tabla de parámetros TCRT 5000/5000L **
+**Tabla de parámetros TCRT 5000/5000L**
 ![Parámetros eléctricos](https://user-images.githubusercontent.com/22893383/125136165-90313a80-e10a-11eb-8726-9f392ec72adc.png)  
 
 **Diagrama y esquema de TCRT 5000/5000L**
