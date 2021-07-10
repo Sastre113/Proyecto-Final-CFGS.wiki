@@ -45,7 +45,13 @@
  
 >[3.4 De que se encargará la placa Arduino Mega 2560](Pliego-de-condiciones#3.4)  
 >>[3.4.1 Descripción general sus funciones](Pliego-de-condiciones#3.4.1)
-  
+[3.4.2 Explicación del código que ejecutara Arduino](Pliego-de-condiciones#3.4.2)
+>>>[3.4.2.1 Librerías y Variables globales](Pliego-de-condiciones#3.4.2.1)
+[3.4.2.2 Arranque de Arduino](Pliego-de-condiciones#3.4.2.2)
+[3.4.2.3 Loop](Pliego-de-condiciones#3.4.2.3)
+[3.4.2.4 Funciones](Pliego-de-condiciones#3.4.2.4)
+
+
 >[3.5 Interfaz para dispositivos sobremesa](Pliego-de-condiciones#3.5)     
 >>[3.5.1 Descripción y objetivo de la interfaz](Pliego-de-condiciones#3.5.1)   
 [3.5.2 Interfaz y su funcionamiento](Pliego-de-condiciones#3.5.2)   
