@@ -250,6 +250,42 @@ Sus funciones serán las siguientes:
 * **Control de pantalla LCD**. Esta pantalla indicara a los usuarios el estado del parking, sabiendo así, antes de entrar en él, si hay plazas ocupadas. También se mostrara información de la temperatura y la humedad y si se ha concedido o no, el acceso al parking.
 * **Control de ventilación e iluminación**, que mediante un relé se conmutara dada ciertas circunstancias 
 
+## 3.5 Interfaz para dispositivos sobremesa <a name="3.5"/>
+### 3.5.1 Descripción y objetivo de la interfaz <a name="3.5.1"/>
+La interfaz buscara un manejo simple, rápido y eficaz para gestionar nuestro parking. Aunque la programación que llevara la placa arduino estará pensada para funcionar de manera autónoma, se decidió añadir al proyecto una interfaz para tener un control puntual de ciertas facetas del parking. Además, de obtener datos del parking.
 
+La interfaz será creada  con la aplicación C++ Builder 6.   
+![C++ Builder 6](https://user-images.githubusercontent.com/22893383/125174070-08f3cd80-e1c3-11eb-85fa-b76d15f42470.png)  
+
+### 3.5.2 Interfaz y su funcionamiento <a name="3.5.2"/>  
+![Interfaz](https://user-images.githubusercontent.com/22893383/125174085-21fc7e80-e1c3-11eb-85dc-2916338ccc1d.png)  
+A simple vista se puede diferenciar 4 áreas bien definidas.
+* Conectividad
+* Plazas del Parking
+* Control del Parking
+* Datos de Parking
+
+#### 3.5.2.1 Conectividad <a name="3.5.2.1"/>
+La 1º área por la que deberá pasar cualquier usuario que use la interfaz será la de conectividad. Desde esta área, se eligiera el puerto de conexión usado para comunicación serial, la velocidad de comunicación en baudios, la paridad y el tamaño de las tramas en bits.   
+![Conectividad](https://user-images.githubusercontent.com/22893383/125174106-43f60100-e1c3-11eb-86e4-91f5e132f599.png)  
+
+#### 3.5.2.2 Plazas del Parking <a name="3.5.2.2"/>
+Esta área tiene como objeto dar una visión rápida del estado de las plazas, su numeración, la ubicación de la plaza y el estado de los usuarios.  
+![Plazas del Parking](https://user-images.githubusercontent.com/22893383/125174137-7869bd00-e1c3-11eb-925a-cf785e168a9b.png)  
+
+#### 3.5.2.3 Control del Parking <a name="3.5.2.3"/>
+Desde el área de control, podremos manejar manualmente el sistema de ventilación, la iluminación y la alarma.  
+![Control del Parking](https://user-images.githubusercontent.com/22893383/125174143-815a8e80-e1c3-11eb-8e0b-41eca4b6a884.png)  
+
+#### 3.5.2.4 Datos de Parking <a name="3.5.2.4"/>
+En esta área nos encontraremos con diferentes datos a modo de información para el usuario que maneja la interfaz. Como la temperatura y humedad del parking, los usuarios registrados en el parking, el estado de la barrera y el tiempo de ocupación de cada plaza.   
+![Datos de Parking](https://user-images.githubusercontent.com/22893383/125174148-891a3300-e1c3-11eb-961c-c48889ed62eb.png)  
+
+## 3.5.3 Modo de comunicación entre Arduino y el PC <a name="3.5.3"/>
+
+La comunicación entre la interfaz y arduino se realiza mediante comunicación serie. Arduino cuenta con sus propias librerías para hacer esto posible, pero en el caso de C++ Builder 6 será necesario instalar la librería CPortLib para la gestión de la comunicación serie.
+
+El componente TComPort (desarrollado por Dejan Crnila de Eslovenia) es un componente gratuito para comunicaciones serie para Delphi y C++ Builder. Permite el acceso al puerto serie del PC en Windows XP, Vista y Windows 7. TComPort se basa en la API de Windows por lo que es totalmente compatible con los controladores o drivers pasarela tipo USB - RS232. Es fácil de utilizar para propósitos de comunicación serie básicos. En tcomport.rar está disponible la versión 4.11 y en la página oficial http://sourceforge.net/projects/comport/ estará disponible la última versión.
+TComPort encapsula en un componente no visible el acceso al puerto serie del PC. Tiene métodos que permiten abrir y cerrar el puerto, así como escribir y recibir datos a través de él. 
 
 
